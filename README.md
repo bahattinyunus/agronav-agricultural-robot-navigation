@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
   <img src="./figures/banner.png" alt="Agronav Banner" width="100%">
   
